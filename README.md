@@ -6,7 +6,7 @@
 - 🔬 **Current Focus:** Hardware-software bridges, Model Context Protocol (MCP) serial tools, and embedded robotics
 - 🌐 **Portfolio & Research:** [Tarun Tej](https://taruntej.netlify.app/)
 - 🐦 **X (Building in Public):** [@_Taruntej](https://x.com/@_taruntej)
-- 💼 **LinkedIn:** ([Tarun Tej VS])(https://www.linkedin.com/in/its-taruntej)
+- 💼 **LinkedIn:** [Tarun Tej VS](https://www.linkedin.com/in/its-taruntej)
 
 ---
 
