@@ -4,7 +4,7 @@
 
 - ⚡ **Flagship Open-Source Tool:** [`no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu/) — Anti-hallucination embedded hardware skill prompt (`SKILL.md`) for vibe-coders & makers
 - 🔬 **Current Focus:** Hardware-software bridges, Model Context Protocol (MCP) serial tools, and embedded robotics
-- 🌐 **Portfolio & Research:** [taruntej.netlify.app](https://taruntej.netlify.app/)
+- 🌐 **Portfolio & Research:** [taruntej](https://taruntej.netlify.app/)
 - 🐦 **X (Building in Public):** [@_Taruntej](https://x.com/@_taruntej)
 - 💼 **LinkedIn:** [Tarun Tej VS]([https://linkedin.com](https://www.linkedin.com/in/its-taruntej)
 
