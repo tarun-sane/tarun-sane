@@ -2,11 +2,11 @@
 
 18 y/o builder, maker, independent AI & hardware researcher, and founder of a stealth startup from India — building physical electronics, ESP32/robotics systems, and open-source agentic AI tools.
 
-- ⚡ **Flagship Open-Source Tool:** [`no-smoke-mcu`](https://github.com) — Anti-hallucination embedded hardware skill prompt (`SKILL.md`) for vibe-coders & makers
+- ⚡ **Flagship Open-Source Tool:** [`no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu/) — Anti-hallucination embedded hardware skill prompt (`SKILL.md`) for vibe-coders & makers
 - 🔬 **Current Focus:** Hardware-software bridges, Model Context Protocol (MCP) serial tools, and embedded robotics
-- 🌐 **Portfolio & Research:** [taruntej.vercel.app](https://vercel.app)
-- 🐦 **X (Building in Public):** [@_Taruntej](https://x.com)
-- 💼 **LinkedIn:** [Tarun Tej VS](https://linkedin.com)
+- 🌐 **Portfolio & Research:** [taruntej.netlify.app](https://taruntej.netlify.app/)
+- 🐦 **X (Building in Public):** [@_Taruntej](https://x.com/@_taruntej)
+- 💼 **LinkedIn:** [Tarun Tej VS]([https://linkedin.com](https://www.linkedin.com/in/its-taruntej)
 
 ---
 
