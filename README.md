@@ -1,6 +1,6 @@
 ### Hey, I'm Tarun Tej VS 👋
 
-18 y/o builder, maker, independent AI & hardware researcher, and founder of a stealth startup from India — building physical electronics, ESP32/robotics systems, and open-source agentic AI tools.
+18 y/o builder, maker, independent AI & hardware researcher, and founder of a stealth startup from India — building physical electronics, ESP32/robotics systems, and consumer electronics & open-source agentic AI tools.
 
 - ⚡ **Flagship Open-Source Tool:** [`no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu/) — Anti-hallucination embedded hardware skill prompt (`SKILL.md`) for vibe-coders & makers
 - 🔬 **Current Focus:** Hardware-software bridges, Model Context Protocol (MCP) serial tools, and embedded robotics
