@@ -1,4 +1,4 @@
-### Hey, I'm Tarun Tej VS 👋
+### Hey, I'm Tarun Tej V.S 👋
 
 18 y/o builder, maker, independent AI & hardware researcher, and founder of a stealth startup from India — building physical electronics, ESP32/robotics systems, and consumer electronics & open-source agentic AI tools.
 
