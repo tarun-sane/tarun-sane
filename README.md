@@ -15,6 +15,8 @@ Building physical electronics, ESP32/robotics systems, open-source agentic AI to
   <a href="https://x.com/_taruntej"><img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" height="26" alt="X"/></a>
   <a href="https://www.linkedin.com/in/its-taruntej"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn"/></a>
   <a href="https://medium.com/@tarun.tej"><img src="https://img.shields.io/badge/Medium-111111?style=flat-square&logo=medium&logoColor=white" height="26" alt="Medium"/></a>
+  <a href="https://dev.to/_taruntej"><img src="https://img.shields.io/badge/Dev.to-111111?style=flat-square&logo=devdotto&logoColor=white" height="26" alt="Dev.to"/></a>
+  <a href="mailto:work.taruntej@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email"/></a>
 </p>
 
 </div>
