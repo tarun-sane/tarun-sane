@@ -10,9 +10,12 @@ Building physical electronics, ESP32/robotics systems, open-source agentic AI to
 
 <br/>
 
-<a href="https://taruntej.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="28"/></a>
-<a href="https://x.com/_taruntej"><img src="https://img.shields.io/badge/X_@_TARUNTEJ-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" height="28"/></a>
-<a href="https://www.linkedin.com/in/its-taruntej"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"/></a>
+<p align="left">
+  <a href="https://taruntej.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=netlify&logoColor=white" height="26" alt="Portfolio"/></a>
+  <a href="https://x.com/_taruntej"><img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" height="26" alt="X"/></a>
+  <a href="https://www.linkedin.com/in/its-taruntej"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@tarun.tej"><img src="https://img.shields.io/badge/Medium-111111?style=flat-square&logo=medium&logoColor=white" height="26" alt="Medium"/></a>
+</p>
 
 </div>
 
@@ -148,3 +151,4 @@ Building physical electronics, ESP32/robotics systems, open-source agentic AI to
 <div align="right">
   <sub><code>TARUN TEJ V.S</code> // <code>ENGINEERED FOR SIGNAL, NOT NOISE</code></sub>
 </div>
+
