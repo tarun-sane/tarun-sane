@@ -2,9 +2,13 @@
 
 # TARUN TEJ V.S
 
-<code>18 · INDIA · HARDWARE × AI RESEARCHER · BUILDER &amp; MAKER</code>
+<br>
 
-<br/>
+<p align="left">
+  <kbd>18</kbd> · <kbd>INDIA</kbd> · <kbd>HARDWARE × AI</kbd> · <kbd>RESEARCHER &amp; BUILDER</kbd> · <kbd>NO MAGIC SMOKE</kbd>
+</p>
+
+<br>
 
 Building physical electronics, ESP32/robotics systems, open-source agentic AI tools, and zero-bloat SaaS.
 
