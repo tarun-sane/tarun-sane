@@ -31,10 +31,11 @@ Building physical electronics, ESP32/robotics systems, open-source agentic AI to
 
 ### `01` // FEATURED WORK &amp; FOCUS
 
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/tarun-sane/no-smoke-mcu/">no-smoke-mcu ↗</a></b><br/>
+      <a href="https://github.com/tarun-sane/no-smoke-mcu/"><kbd><b>no-smoke-mcu ↗</b></kbd></a><br/><br/>
       <sub>FLAGSHIP OPEN-SOURCE</sub><br/><br/>
       Anti-hallucination embedded hardware skill prompt (<code>SKILL.md</code>) engineered for AI coding agents, vibe-coders, and makers.<br/><br/>
       <kbd>SKILL.md</kbd> <kbd>ESP32</kbd> <kbd>Agentic AI</kbd>
